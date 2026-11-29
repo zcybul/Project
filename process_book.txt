@@ -1,0 +1,16 @@
+Date of entry: 29.11.26
+What I’ve worked on: Getting the IMDB database, opening it as pandas DataFrame.
+What problems I encountered: My initial intention was to scrape IMDB, but it is not allowed, so I decided to use the database. Other than that: encoding issues.
+What I learned: checking the status of a request for url.
+Which resources did I use:
+https://data.imdb.com/non-commercial-datasets/
+
+
+
+
+
+Date of entry:
+What I’ve worked on:
+What problems I encountered:
+What I learned:
+Which resources did I use:
