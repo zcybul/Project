@@ -1,3 +1,8 @@
 RQ: What are the common characteristics of the Guardians top 100 movies of 21st century?
 common characteristics: focus on genre, year of production,
 visualising the year of production, genre, (director?) of top 100 movies of 21st century by the guardian
+
+or
+
+RQ: How different are ratings of top 100 movies of 21st century (by the guardian) based on sources (imdb, rottentomatoes critic score, audience score)?
+viusalising ratings
