@@ -1,4 +1,12 @@
-RQ: How different are ratings of top 100 movies of 21st century (by the guardian) based on sources (imdb, rottentomatoes critic score, audience score)?
-viusalising ratings
-common characteristics: focus on genre, year of production,
-visualising the year of production, genre, (director?) of top 100 movies of 21st century by the guardian
+RQ: How different are ratings of top 100 movies of 21st century (by the guardian) based on sources (imdb, rottentomatoes critic score and audience score)?
+
+I will be analysing the ratings of top 100 movies, as given by 3 different sources (I am counting the rotten tomatoes critic and audience reviews separately). I will be using imdb database, available from imdb website and rotten tomatoes data prepared by Tiago Rocha (2024).
+The end goal will be to visualise the differences in the ratings if they exist, by creating an aggregated box plot of the ratings for each movie.
+I will be using SciPy for simple statistical analysis of the data and Seaborn for visualisation.
+
+
+Sources:
+
+https://data.imdb.com/non-commercial-datasets/
+
+Rocha, Tiago (2024), “Rotten Tomatoes Movies”, Mendeley Data, V1, doi: 10.17632/kbpvrwfp5z.1
